@@ -59,7 +59,6 @@ function isEndgame() {
 }
 
 
-
 // Less important things beyond this point!
 
 // Style for the background, can be a function
