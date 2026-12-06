@@ -33,3 +33,6 @@ addLayer("p", {
     },
     layerShown(){return true}
 })
+
+if (hasUpgrade('p', 11)) gain = gain.times(2)
+    
