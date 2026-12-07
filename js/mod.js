@@ -1,5 +1,6 @@
 let modInfo = {
 	name: "The ← Tree",
+	id: "Notations",
 	author: "Xander Tran",
 	pointsName: "Pixel Cubes",
 	modFiles: ["layers.js", "tree.js"],
@@ -42,6 +43,7 @@ function getPointGen() {
 		return new Decimal(0)
 
 	let gain = new Decimal(1)
+    if (hasUpgrade('p', 11)) gain = gain.times(1.69)
 	return gain
 }
 
@@ -51,11 +53,12 @@ function addedPlayerData() { return {
 
 // Display extra things at the top of the page
 var displayThings = [
+	display(bars)
 ]
 
 // Determines when the game "ends"
 function isEndgame() {
-	return player.points.gte(new Decimal("2688"))
+	return player.points.gte(new Decimal("10000"))
 }
 
 
