@@ -67,11 +67,11 @@ addLayer("p", {
     },
     tabFormat: [
     "main-display",
-    "prestige-button",
     "milestones",
     "infoboxes",
     "blank",
     ["bar", "bigBar"],
+    "prestige-button",
     "upgrades"
 ],
     layerShown(){return true}
